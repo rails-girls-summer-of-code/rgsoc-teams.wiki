@@ -11,7 +11,7 @@ Since the 2015 instalment, Seasons were introduced. A Season has data about the 
 - Proposals close
 
 The app behaves differently depending on what phase of the current season it is in. 
-For example: not every nav bar item is visible in every part of the year.
+For example: not every nav bar item is visible in every part of the year. For an example: see [How to get access to the application form](https://github.com/rails-girls-summer-of-code/rgsoc-teams/wiki/How-to:-get-access-to-the-application-form)
   
 ### Roles
 The site support different roles for users:
