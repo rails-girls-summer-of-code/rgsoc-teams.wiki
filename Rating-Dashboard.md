@@ -106,11 +106,17 @@ These fields serve mostly for statistics.
 
 Feedback left by other reviewers will be shown here. You can also add any comments you have.
 
+On the right side of the page, you'll find the section to leave your ratings, which brings us to the next section.
 
+## Rating an application
 
+You can rate the individual criteria of a team based on their application information on a scale from 0 to 10. You can hover your computer cursor over each of these to get a breakdown of how you may like to rate these.
 
+> **Note**: Don't worry about being too harsh or too lenient. This is why we have three people review an application!
 
-## Your Todos
+At the bottom of the rating dashboard, you'll find checkboxes to like or set an application as a personal favourite. You can "like" as many applications as you like, but note that you can set a maximum of two applications as favourites. Note that if you don't have any favourites, that's fine, too!
+
+## Your TODOs
 
 Here you'll find the applications that have been automatically assigned to you. Applications that you've already rated are highlighted in green. Above the table of applications, you'll find how many applications you still need to rate out of the number assigned to you. 
 
@@ -121,4 +127,41 @@ You'll find the following columns:
 - Application: This is the name of the team applying.
 - Eligible: If a flag has been either automatically or manually given to a team that disqualifies them from being eligible for the program.
 - Signed off (Project 1 and 2): Mentors are given the option to sign off on a project. They can review a team's application and mark them as a team that they think would be a good fit.
-- Rated at: 
+- Rated at: The last point at which you edited a rating!
+
+## All Applications
+
+Here you'll get an overview for all applications sent in for the current season of RGSoC.
+
+You'll be able to apply the following filters:
+
+- Hide Remote team: Teams that are far away from each other
+- Hide Male gender
+- Hide Selected: Teams that have already been selected for this season.
+- Hide Zero community: Teams that have no community involvement
+- Hide Age below 18
+- Hide Less than two coaches
+
+### Application Table
+
+Here you'll find the teams shown by the following columns:
+
+- ID (sortable): The Database ID of the team
+- Application (sortable): The name of the team, linking to their current application.
+- Projects: Both projects that the students have selected, linked to them accordingly
+- Location: Both students' locations given
+- Coaching Company (sortable): If the applicants or reviewers have listed a coaching company
+- Money ($): The stipends requested by each student
+- Hours per week: This shows the choices between full-time and part-time students
+- Flags: Any automatic or manually-set flags that could disqualify a team.
+- Mentor Signoffs: Signoffs made by the mentors in the order that they were selected by the team
+- Mentor Favs: As above, but for mentors' favourite applications
+- Picks (sortable): Reviewers can set a maximum of two applications as their favourite (see the above section), which are aggregated here
+- Likes (sortable): Same as above, but for likes.
+- Average Points (sortable): The average automatically-calculated score for all reviewers who submitted a rating for a team.
+- Median Points (sortable): As above, but the median of the three.
+- Strictness Corrected (sortable): Taking into account how strict reviewers were, we automatically adjust here
+- Ratings: The ratings submitted by each of the reviewers assigned to that application
+- Misc: Any comments left by reviewers
+
+At the bottom of this page, you'll find the functionality to download a CSV file of the above table.
